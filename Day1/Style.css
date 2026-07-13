@@ -1,0 +1,52 @@
+h1{
+    text-align: center;
+    color: black;
+    background-color: rgb(162,178,192);
+    border-color: black;
+    border-style: solid;
+}
+para1{
+    text-align: start;
+    color:black;
+    background-color: rgb(162, 178, 192);
+
+}
+body{
+    background-color: rgb(50, 77, 101);
+}
+h2{
+    text-align: start;
+    color: black;
+    background-color: rgb(162, 178, 192);
+    border-color: black;
+    border-style: solid;
+}
+h3{
+    text-align: start;
+    color: black;
+    background-color:rgb(162, 178, 192) ;
+    border-color: black ;
+    border-style: solid;
+}
+img{
+border-style:double ;
+    border-color: black;
+text-align: center;
+display: block;
+margin: auto;
+    
+
+}
+li{
+    text-align: center;
+    background-color: rgb(50,77,101);
+    border-color: black;
+    border-style: groove;
+}
+p{
+    text-align: start;
+    color: black;
+    background-color: rgb(162,178, 192);
+    border-color: black;
+    border-style: solid ;
+}
